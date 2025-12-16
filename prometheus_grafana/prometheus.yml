@@ -10,6 +10,6 @@ scrape_configs:
           app: "prometheus"
 
 
-  - job_name: "node"
+  - job_name: "node_exporter"
     static_configs:
-      - targets: ["node:9100"]
+      - targets: ["node-exporter:9100"]
